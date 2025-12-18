@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>booking</title>
+    <link rel="stylesheet" href="styel.css">
+</head>
+
+<body>
+    <!-- booking -->
+    <nav class="navbar">
+        <div class="nav_continar">
+            <h1><a href="#" class="brand">we school</a></h1>
+            <ul class="nav_links">
+                <li><a href="index.html" class="nav_links_links">home</a></li>
+                <li><a href="login.html" class="nav_links_links">login</a></li>
+            </ul>
+        </div>
+            <div class="clear_fix"></div>
+    </nav>
+    <main>
+        <section class="form-bage">
+            <h2>booking form </h2>
+            <form action="">
+                <div>
+                    <label for="name"> name</label>
+                    <input type="text" name="name" id="name" required>
+                </div>
+                <div>
+                    <label for="email"> email</label>
+                    <input type="email" name="email" id="email" required>
+                </div>
+                <div>
+                    <label for="number">phone</label>
+                    <input type="number" name="number" id="number" required>
+                </div>
+                <div>
+                    <label for="date"> arrival date </label>
+                    <input type="date" name="date" id="date" value="date" required>
+                </div>
+                <div>
+                    <label for="date"> departure date </label>
+                    <input type="date" name="date" id="date" value="date" required>
+                </div>
+                <div>
+                    <label for="room type">room type </label>
+                    <select name="room type" id="room type" vaiue="room type" required>
+                        <option value="">~~select room~~</option>
+                        <option value="single">single</option>
+                        <option value="Double">Double</option>
+                        <option value="suite">suite</option>
+                    </select>
+                </div>
+                <fieldset required>
+                    <legend>service</legend>
+                    <input type="checkbox" name="breakfast" id="breakfast" value="breakfast">
+                    <label for="breakfast">breakfast</label>
+                    <input type="checkbox" name="free Wi-Fi" id="free Wi-Fi" value="free Wi-Fi">
+                    <label for="free Wi-Fi">free Wi-Fi</label>
+                </fieldset>
+                <fieldset>
+                    <legend>payment</legend>
+                    <input type="radio" name="payment" id="payment" value="cash" required>
+                    <label for="payment">cash</label>
+                    <input type="radio" name="payment" id="payment" value="card" required>
+                    <label for="payment">card</label>
+                </fieldset>
+                <div>
+                    <div>
+                        <label for=" file">upload ID</label>
+                        <input type="file" name="file" required>
+                    </div>
+                    <label for="notes">notes</label>
+                    <textarea name="notes" id="notes" value="notes"></textarea>
+                    <button type="submit" class="btn">book now</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+
+</body>
+</html>

@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    background-color: white;
+    line-height: 1.5;
+}
+
+.navbar {
+    background-color: #0b4561;
+}
+
+.nav_continar {
+    width : 85%;
+    margin: 0 auto;
+}
+
+.brand {
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    float: left;
+    padding: 15px 0;
+    margin: 10px;
+    padding-left: 20px;
+    text-align: center;
+}
+
+.nav_links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    margin-top: 20px;
+    float: right;
+    margin: 30px;
+}
+
+.nav_links li {
+    display: inline-block;
+    text-align: center;
+}
+
+.clear_fix {
+    clear: both;
+}
+
+.nav_links li a {
+    display: inline;
+    color: #fff;
+    text-decoration: none;
+    margin: 10px;
+    margin-right: 40px;
+    padding: 10px 10px;
+    margin-bottom: 0px;
+
+}
+
+.nav_links_links {
+    border-radius: 5px;
+    display: block;
+    text-decoration: none;
+}
+
+.nav_links_links:hover {
+    background-color: #546267;
+    border-radius: 4px;
+}
+
+@media (min-width:601px) and (max-width:100px){
+    .nav_links li{
+        
+    }
+}
+    
+
+
+
+
+@media screen and (max-width:600px){
+.navbar{
+    text-align: center;
+}
+.nav_links li {display: block;}
+.nav_links {
+    float: none;
+    padding: 5px;
+}
+.brand {
+    float: none;
+    padding: 10px;
+}
+}
+
+.hero {
+    background-image: url("we\ school.jpg");
+    text-align: center;
+    padding-top: 80px;
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero h2 {
+    font-size: 50px;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.btn {
+    text-align: center;
+    display: inline-block;
+    font-weight: bold;
+    color: #fff;
+    padding: 10px;
+    background: #ff7a18;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    text-decoration: none;
+    margin-right: 10px;
+
+}
+
+.btn_2 {
+    background: transparent;
+    border: 2px solid #fff;
+    text-decoration: none;
+    border-radius: 10%;
+}
+
+.btn:hover {
+    background-color: #e86d15;
+}
+
+.our_programs {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.our_programs h3 {
+    color: #0b4561;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.card-container {
+    width: 90%;
+    margin: auto;
+    background-color: cadetblue;
+}
+
+.card {
+    float: left;
+    background-color: #fff;
+    margin: 20px;
+    width: 30%;
+    height: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 1);
+    border: 1px solid #ddd;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+}
+
+.card h3 {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.card p {
+    padding: 20px;
+}
+
+.clear_fix {
+    clear: both;
+}
+
+.side-footer {
+    background-color: #f0f0f0f0;
+    padding: 15px;
+    text-align: center;
+}
+             /* form bage */
+.form-bage{
+    max-width: 600px;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 30px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .5);
+    border-radius: 10px;
+}
+.form-bage h2{
+    color: #0b4561;
+    text-align: center;
+    margin-bottom: 20px;
+}
+form input ,form select ,form textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius:5px ;
+    margin-top: 5px;
+}
+label{
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+}
+fieldset{
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+legend{
+    color: #0b4561;
+    font-weight: bold;
+}
+fieldset label{
+    display: inline-block;
+    margin-right: 15px;
+}
+input[type="checkbox"],
+input[type="radio"]{
+    width: auto;
+    margin-right: 5px;
+}
+form button{
+    border: none;
+    width: 100%;
+    cursor: pointer;
+}
